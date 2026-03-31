@@ -1,0 +1,17 @@
+# Keep the public repo fresh and source-focused
+evolutionary-locomotion-lab/build/
+evolutionary-locomotion-lab/build-vs/
+evolutionary-locomotion-lab/build-win/
+evolutionary-locomotion-lab/experiments/
+
+# Obvious local conversation / notes / screenshots
+*Convorsation*.txt
+*Conversation*.txt
+*Terminal Ai*.txt
+Saved struggles*.txt
+Saved Struggles*.txt
+*.png
+
+# OS noise
+.DS_Store
+Thumbs.db
